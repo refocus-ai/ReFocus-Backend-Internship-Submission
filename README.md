@@ -1,4 +1,4 @@
-# ReFocus-Backend-Intership-Submission
+# ReFocus-Backend-Internship-Submission
 Backend submissions for the ReFocus Internship positions.
 
 To start:
